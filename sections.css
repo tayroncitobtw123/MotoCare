@@ -1,0 +1,565 @@
+
+/*MOTocare - SECCIONES*/
+
+/* PURPOSE */
+
+.purpose-section {
+    background: var(--white);
+}
+
+.purpose-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 70px;
+}
+
+.purpose-image {
+    overflow: hidden;
+    border-radius: 10px;
+    min-height: 400px;
+}
+
+.purpose-image img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+}
+
+.purpose-content p {
+    color: var(--gray);
+    margin-bottom: 15px;
+}
+
+/* MOTORCYCLE */
+
+.motorcycle-section {
+    background: var(--light-gray);
+}
+
+.motorcycle-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.motorcycle-card {
+    background: var(--white);
+    padding: 30px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    transition: 0.3s;
+}
+
+.motorcycle-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--primary);
+}
+
+.card-number {
+    color: var(--primary);
+    font-family: 'Montserrat', sans-serif;
+    font-size: 30px;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+.motorcycle-card h3 {
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.motorcycle-card p {
+    color: var(--gray);
+    font-size: 14px;
+}
+
+/* MAINTENANCE */
+
+.maintenance-section {
+    background: var(--white);
+}
+
+.maintenance-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.maintenance-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.maintenance-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+}
+
+.maintenance-card img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+}
+
+.maintenance-card-content {
+    padding: 25px;
+}
+
+.maintenance-category {
+    font-size: 11px;
+    color: var(--primary);
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+.maintenance-card h3 {
+    margin: 10px 0;
+    font-size: 21px;
+}
+
+.maintenance-card p {
+    color: var(--gray);
+    font-size: 14px;
+}
+
+/* GALLERY */
+
+.gallery-section {
+    background: var(--dark);
+    color: var(--white);
+}
+
+.gallery-section .section-heading p {
+    color: #9ca3af;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.gallery-item {
+    position: relative;
+    height: 300px;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.gallery-item.gallery-large {
+    height: 400px;
+    grid-row: span 2;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.06);
+}
+
+.gallery-item::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to top,
+        rgba(0, 0, 0, 0.85),
+        transparent 65%
+    );
+}
+
+.gallery-item figcaption {
+    position: absolute;
+    z-index: 2;
+    left: 25px;
+    bottom: 25px;
+}
+
+.gallery-item h3 {
+    font-size: 23px;
+    margin-bottom: 5px;
+}
+
+.gallery-item p {
+    font-size: 13px;
+    color: #d1d5db;
+}
+
+/* TIPS */
+
+.tips-section {
+    background: var(--light-gray);
+}
+
+.tips-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 70px;
+    align-items: center;
+}
+
+.tips-text p {
+    color: var(--gray);
+    margin-bottom: 30px;
+}
+
+.tips-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.tip-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    background: var(--white);
+    padding: 25px;
+    border-radius: 8px;
+}
+
+.tip-number {
+    color: var(--primary);
+    font-family: 'Montserrat', sans-serif;
+    font-size: 24px;
+    font-weight: 800;
+}
+
+.tip-item h3 {
+    font-size: 17px;
+    margin-bottom: 5px;
+}
+
+.tip-item p {
+    color: var(--gray);
+    font-size: 14px;
+}
+
+/* VIDEO */
+
+.video-section {
+    background: var(--white);
+}
+
+.video-container {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background: var(--dark);
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.video-container iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+.video-caption {
+    text-align: center;
+    color: var(--gray);
+    font-size: 14px;
+    margin-top: 20px;
+}
+
+/* REGISTER */
+
+.register-section {
+    background: var(--dark);
+    color: var(--white);
+}
+
+.register-grid {
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    align-items: start;
+    gap: 60px;
+}
+
+.register-information {
+    position: sticky;
+    top: 120px;
+}
+
+.register-information > p {
+    color: #9ca3af;
+    margin-bottom: 35px;
+}
+
+.register-benefit {
+    border-left: 3px solid var(--primary);
+    padding-left: 20px;
+    margin-bottom: 25px;
+}
+
+.register-benefit h3 {
+    font-size: 17px;
+    margin-bottom: 5px;
+}
+
+.register-benefit p {
+    color: #9ca3af;
+    font-size: 14px;
+}
+
+.form-card {
+    background: var(--white);
+    color: var(--dark);
+    padding: 40px;
+    border-radius: 10px;
+}
+
+.form-card > h3 {
+    font-size: 25px;
+    margin-bottom: 5px;
+}
+
+.form-description {
+    color: var(--gray);
+    margin-bottom: 30px;
+    font-size: 14px;
+}
+
+.form-group {
+    margin-bottom: 22px;
+}
+
+.form-group > label:not(.checkbox-option) {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.form-group input[type="text"],
+.form-group input[type="number"],
+.form-group input[type="date"],
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 13px 14px;
+    border: 1px solid var(--border);
+    border-radius: 5px;
+    outline: none;
+    background: #fafafa;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: var(--primary);
+    background: var(--white);
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.radio-group,
+.checkbox-group {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.radio-option,
+.checkbox-option {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.radio-option input,
+.checkbox-option input {
+    accent-color: var(--primary);
+    width: 16px;
+    height: 16px;
+}
+
+.privacy-group {
+    padding: 15px;
+    background: var(--light-gray);
+    border-radius: 5px;
+}
+
+.privacy-group .checkbox-option {
+    align-items: flex-start;
+}
+
+.form-button {
+    width: 100%;
+    border: none;
+}
+
+.form-message {
+    margin-top: 15px;
+    font-size: 14px;
+    text-align: center;
+}
+
+/* HISTORY */
+
+.history-section {
+    background: var(--light-gray);
+}
+
+.history-container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.empty-history {
+    text-align: center;
+    background: var(--white);
+    padding: 40px;
+    border-radius: 8px;
+    color: var(--gray);
+}
+
+.history-card {
+    background: var(--white);
+    border-radius: 8px;
+    padding: 25px;
+    border: 1px solid var(--border);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.history-card h3 {
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.history-card p {
+    color: var(--gray);
+    font-size: 14px;
+}
+
+.history-card .history-type {
+    color: var(--primary);
+    font-weight: 700;
+}
+
+.history-card .history-notes {
+    grid-column: 1 / -1;
+    padding-top: 10px;
+    border-top: 1px solid var(--border);
+}
+
+.clear-button {
+    margin-top: 25px;
+}
+
+/* RESPONSIVE SECTIONS */
+
+@media (max-width: 1000px) {
+
+    .motorcycle-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .purpose-grid,
+    .tips-container {
+        gap: 40px;
+    }
+
+    .register-grid {
+        gap: 30px;
+    }
+
+}
+
+@media (max-width: 700px) {
+
+    .purpose-grid,
+    .tips-container,
+    .register-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .purpose-image {
+        min-height: auto;
+    }
+
+    .purpose-image img {
+        height: 300px;
+    }
+
+    .motorcycle-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .maintenance-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .maintenance-card img {
+        height: 230px;
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-item,
+    .gallery-item.gallery-large {
+        height: 280px;
+        grid-row: auto;
+    }
+
+    .tips-container {
+        gap: 35px;
+    }
+
+    .register-information {
+        position: static;
+    }
+
+    .form-card {
+        padding: 25px;
+    }
+
+    .history-card {
+        grid-template-columns: 1fr;
+    }
+
+    .history-card .history-notes {
+        grid-column: auto;
+    }
+
+}
+
+@media (max-width: 450px) {
+
+    .hero h1 {
+        font-size: 39px;
+    }
+
+    .section-heading h2,
+    .purpose-content h2,
+    .tips-text h2,
+    .register-information h2 {
+        font-size: 28px;
+    }
+
+    .form-card {
+        padding: 20px;
+    }
+
+}
